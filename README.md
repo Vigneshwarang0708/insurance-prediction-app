@@ -10,6 +10,10 @@ The main objective of this project is to build a machine learning model that est
 
 Users can enter their details through the Streamlit interface and receive an estimated insurance charge.
 
+## Live Demo
+
+https://insurance-prediction-app-yhb3dvargpcm7y5aqxyruh.streamlit.app/
+
 ## Technologies Used
 
 - **Python** – Programming language
